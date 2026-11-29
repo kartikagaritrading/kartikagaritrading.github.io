@@ -115,8 +115,7 @@
    "15m": "up",
    "1h": "side",
    "4h": "down",
-   "1d": "down",
-   "1w": "side"
+   "1d": "down"
   },
   "rz": "n",
   "seen": [
