@@ -38,7 +38,7 @@
   "tf": {
    "5m": "down",
    "15m": "down",
-   "1h": "up",
+   "1h": "side",
    "4h": "down",
    "1d": "down",
    "1w": "down"
@@ -128,16 +128,6 @@
  },
  "_morning": "2026-12-01",
  "_follow": [
-  {
-   "name": "BITCOIN",
-   "emoji": "🟠",
-   "tag": "#Bitcoin",
-   "ts": 1796148345.2480855,
-   "price": 60356.1015625,
-   "kind": "tf",
-   "rsi": 52.69363101547156,
-   "chg1": -0.11404243754348671
-  },
   {
    "name": "ETHEREUM",
    "emoji": "🔷",
