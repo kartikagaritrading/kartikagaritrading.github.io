@@ -1,8 +1,8 @@
 {
  "BITCOIN": {
-  "photo": 630,
-  "text": 590,
-  "dash": 591,
+  "photo": null,
+  "text": null,
+  "dash": null,
   "cd": {
    "macd": 1794266151.6794894,
    "tf_1h": 1794273050.831651,
@@ -88,7 +88,7 @@
   },
   "tf": {
    "5m": "up",
-   "15m": "down",
+   "15m": "side",
    "1h": "down",
    "4h": "down",
    "1d": "down",
