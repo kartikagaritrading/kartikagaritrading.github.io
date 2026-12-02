@@ -129,16 +129,6 @@
  "_morning": "2026-12-02",
  "_follow": [
   {
-   "name": "NASDAQ",
-   "emoji": "📈",
-   "tag": "#Nasdaq",
-   "ts": 1796222456.4867225,
-   "price": 24584.56640625,
-   "kind": "move",
-   "rsi": 55.407913942375615,
-   "chg1": -0.8620864149934373
-  },
-  {
    "name": "EUR/USD",
    "emoji": "💶",
    "tag": "#EURUSD",
