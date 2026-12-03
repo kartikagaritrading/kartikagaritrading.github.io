@@ -88,14 +88,14 @@
    "rsi": 1796328653.9250984
   },
   "tf": {
-   "5m": "up",
+   "5m": "down",
    "15m": "down",
    "1h": "down",
    "4h": "down",
    "1d": "down",
    "1w": "down"
   },
-  "rz": "n",
+  "rz": "os",
   "seen": [
    "rsi_os",
    "tf"
