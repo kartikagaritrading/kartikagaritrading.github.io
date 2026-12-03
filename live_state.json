@@ -89,7 +89,7 @@
   },
   "tf": {
    "5m": "up",
-   "15m": "down",
+   "15m": "side",
    "1h": "down",
    "4h": "down",
    "1d": "down",
@@ -129,16 +129,6 @@
  },
  "_morning": "2026-12-03",
  "_follow": [
-  {
-   "name": "BITCOIN",
-   "emoji": "🟠",
-   "tag": "#Bitcoin",
-   "ts": 1796320545.2687798,
-   "price": 52980.4609375,
-   "kind": "rsi_os",
-   "rsi": 29.7274228936096,
-   "chg1": -1.8768984992581985
-  },
   {
    "name": "BITCOIN",
    "emoji": "🟠",
