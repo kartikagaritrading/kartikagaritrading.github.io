@@ -18,7 +18,7 @@
    "1d": "down",
    "1w": "down"
   },
-  "rz": "os",
+  "rz": "n",
   "seen": [
    "rsi_os",
    "move",
@@ -88,7 +88,7 @@
    "rsi": 1796370350.1984324
   },
   "tf": {
-   "5m": "side",
+   "5m": "down",
    "15m": "down",
    "1h": "down",
    "4h": "down",
