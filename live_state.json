@@ -133,16 +133,6 @@
    "name": "BITCOIN",
    "emoji": "🟠",
    "tag": "#Bitcoin",
-   "ts": 1796366458.907334,
-   "price": 52499.96875,
-   "kind": "move",
-   "rsi": 34.03443918693756,
-   "chg1": 2.0862523005500053
-  },
-  {
-   "name": "BITCOIN",
-   "emoji": "🟠",
-   "tag": "#Bitcoin",
    "ts": 1796367694.6612544,
    "price": 51138.69921875,
    "kind": "rsi_os",
