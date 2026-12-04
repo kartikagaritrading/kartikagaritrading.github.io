@@ -11,7 +11,7 @@
    "tf_4h": 1796198490.2243865
   },
   "tf": {
-   "5m": "side",
+   "5m": "down",
    "15m": "down",
    "1h": "down",
    "4h": "down",
@@ -64,7 +64,7 @@
   "tf": {
    "5m": "up",
    "15m": "down",
-   "1h": "side",
+   "1h": "down",
    "4h": "side",
    "1d": "down",
    "1w": "down"
