@@ -11,14 +11,14 @@
    "tf_4h": 1796198490.2243865
   },
   "tf": {
-   "5m": "down",
+   "5m": "side",
    "15m": "down",
    "1h": "down",
    "4h": "down",
    "1d": "down",
    "1w": "down"
   },
-  "rz": "os",
+  "rz": "n",
   "seen": [
    "rsi_os",
    "move",
@@ -129,16 +129,6 @@
  },
  "_morning": "2026-12-04",
  "_follow": [
-  {
-   "name": "EUR/USD",
-   "emoji": "💶",
-   "tag": "#EURUSD",
-   "ts": 1796358945.746956,
-   "price": 1.08119797706604,
-   "kind": "rsi_os",
-   "rsi": 29.78162616865984,
-   "chg1": -0.0432460074038399
-  },
   {
    "name": "GOLD",
    "emoji": "🟡",
