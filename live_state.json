@@ -135,16 +135,6 @@
    "name": "ETHEREUM",
    "emoji": "🔷",
    "tag": "#Ethereum",
-   "ts": 1796424655.0076857,
-   "price": 1409.02001953125,
-   "kind": "rsi_os",
-   "rsi": 28.48210327862003,
-   "chg1": -6.085990361983363
-  },
-  {
-   "name": "ETHEREUM",
-   "emoji": "🔷",
-   "tag": "#Ethereum",
    "ts": 1796430674.913404,
    "price": 1415.0,
    "kind": "move",
