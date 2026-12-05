@@ -12,7 +12,7 @@
   },
   "tf": {
    "5m": "up",
-   "15m": "down",
+   "15m": "side",
    "1h": "down",
    "4h": "down",
    "1d": "down",
@@ -37,7 +37,7 @@
   },
   "tf": {
    "5m": "up",
-   "15m": "down",
+   "15m": "side",
    "1h": "down",
    "4h": "down",
    "1d": "down",
@@ -131,16 +131,6 @@
  },
  "_morning": "2026-12-05",
  "_follow": [
-  {
-   "name": "BITCOIN",
-   "emoji": "🟠",
-   "tag": "#Bitcoin",
-   "ts": 1796493342.3189516,
-   "price": 44439.91015625,
-   "kind": "rsi_os",
-   "rsi": 29.68560310327082,
-   "chg1": 2.631401845821642
-  },
   {
    "name": "ETHEREUM",
    "emoji": "🔷",
