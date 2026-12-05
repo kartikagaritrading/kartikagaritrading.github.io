@@ -132,16 +132,6 @@
  "_morning": "2026-12-04",
  "_follow": [
   {
-   "name": "ETHEREUM",
-   "emoji": "🔷",
-   "tag": "#Ethereum",
-   "ts": 1796419872.7542484,
-   "price": 1500.739990234375,
-   "kind": "move",
-   "rsi": 35.208617041774986,
-   "chg1": -2.28475591858185
-  },
-  {
    "name": "BITCOIN",
    "emoji": "🟠",
    "tag": "#Bitcoin",
