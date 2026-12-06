@@ -28,7 +28,7 @@
  "ETHEREUM": {
   "photo": 588,
   "text": 335,
-  "dash": null,
+  "dash": 901,
   "cd": {
    "macd": 1794191999.1258147,
    "rsi": 1796511057.357601,
@@ -51,9 +51,9 @@
   ]
  },
  "GOLD": {
-  "photo": null,
-  "text": null,
-  "dash": null,
+  "photo": 902,
+  "text": 903,
+  "dash": 904,
   "cd": {
    "tf_1h": 1794181851.4414287,
    "move": 1796517963.4678025,
