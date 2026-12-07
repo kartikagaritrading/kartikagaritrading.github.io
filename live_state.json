@@ -89,7 +89,7 @@
    "move": 1796391344.5249197
   },
   "tf": {
-   "5m": "down",
+   "5m": "side",
    "15m": "down",
    "1h": "down",
    "4h": "down",
@@ -119,8 +119,7 @@
    "15m": "down",
    "1h": "side",
    "4h": "down",
-   "1d": "down",
-   "1w": "side"
+   "1d": "down"
   },
   "rz": "n",
   "seen": [
