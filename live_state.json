@@ -64,7 +64,7 @@
   "tf": {
    "5m": "down",
    "15m": "down",
-   "1h": "up",
+   "1h": "side",
    "4h": "up",
    "1d": "down",
    "1w": "down"
