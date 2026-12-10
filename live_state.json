@@ -13,7 +13,7 @@
   "tf": {
    "5m": "down",
    "15m": "down",
-   "1h": "up",
+   "1h": "side",
    "4h": "down",
    "1d": "down",
    "1w": "down"
@@ -63,8 +63,8 @@
   },
   "tf": {
    "5m": "down",
-   "15m": "down",
-   "1h": "up",
+   "15m": "side",
+   "1h": "side",
    "4h": "up",
    "1d": "down",
    "1w": "down"
@@ -131,16 +131,6 @@
  },
  "_morning": "2026-12-10",
  "_follow": [
-  {
-   "name": "BITCOIN",
-   "emoji": "🟠",
-   "tag": "#Bitcoin",
-   "ts": 1796867461.5177166,
-   "price": 48750.28125,
-   "kind": "move",
-   "rsi": 51.39277997660017,
-   "chg1": -1.9554280005826077
-  },
   {
    "name": "NASDAQ",
    "emoji": "📈",
