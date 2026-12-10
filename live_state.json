@@ -62,9 +62,9 @@
    "rsi": 1796304945.543883
   },
   "tf": {
-   "5m": "up",
-   "15m": "side",
-   "1h": "up",
+   "5m": "side",
+   "15m": "down",
+   "1h": "side",
    "4h": "up",
    "1d": "down",
    "1w": "down"
@@ -91,7 +91,7 @@
   "tf": {
    "5m": "down",
    "15m": "down",
-   "1h": "side",
+   "1h": "down",
    "4h": "down",
    "1d": "down",
    "1w": "down"
