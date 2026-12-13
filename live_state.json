@@ -12,7 +12,7 @@
   },
   "tf": {
    "5m": "down",
-   "15m": "down",
+   "15m": "side",
    "1h": "up",
    "4h": "down",
    "1d": "down",
@@ -36,8 +36,8 @@
    "tf_4h": 1796863857.8904471
   },
   "tf": {
-   "5m": "side",
-   "15m": "side",
+   "5m": "down",
+   "15m": "down",
    "1h": "up",
    "4h": "down",
    "1d": "down",
@@ -51,9 +51,9 @@
   ]
  },
  "GOLD": {
-  "photo": 902,
-  "text": 903,
-  "dash": 904,
+  "photo": null,
+  "text": null,
+  "dash": null,
   "cd": {
    "tf_1h": 1794181851.4414287,
    "move": 1797008964.3057716,
@@ -78,9 +78,9 @@
   ]
  },
  "EUR/USD": {
-  "photo": 466,
-  "text": 467,
-  "dash": 468,
+  "photo": null,
+  "text": null,
+  "dash": null,
   "cd": {
    "tf_4h": 1796901350.3962576,
    "tf_1h": 1794250889.721603,
