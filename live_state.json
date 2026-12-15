@@ -51,9 +51,9 @@
   ]
  },
  "GOLD": {
-  "photo": 1115,
-  "text": 1116,
-  "dash": 1117,
+  "photo": null,
+  "text": null,
+  "dash": null,
   "cd": {
    "tf_1h": 1794181851.4414287,
    "move": 1797008964.3057716,
