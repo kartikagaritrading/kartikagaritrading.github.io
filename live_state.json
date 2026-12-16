@@ -43,7 +43,7 @@
    "1d": "down",
    "1w": "down"
   },
-  "rz": "n",
+  "rz": "os",
   "seen": [
    "rsi_os",
    "move",
