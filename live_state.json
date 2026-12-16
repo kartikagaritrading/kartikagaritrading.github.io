@@ -18,7 +18,7 @@
    "1d": "down",
    "1w": "down"
   },
-  "rz": "os",
+  "rz": "n",
   "seen": [
    "rsi_os",
    "move",
@@ -43,7 +43,7 @@
    "1d": "down",
    "1w": "down"
   },
-  "rz": "os",
+  "rz": "n",
   "seen": [
    "rsi_os",
    "move",
@@ -131,16 +131,6 @@
  },
  "_morning": "2026-12-16",
  "_follow": [
-  {
-   "name": "GOLD",
-   "emoji": "🟡",
-   "tag": "#Gold",
-   "ts": 1797428444.9223745,
-   "price": 3647.60009765625,
-   "kind": "move",
-   "rsi": 35.070696384398545,
-   "chg1": -0.8507925064109396
-  },
   {
    "name": "NASDAQ",
    "emoji": "📈",
