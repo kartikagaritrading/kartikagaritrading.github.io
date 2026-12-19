@@ -104,9 +104,9 @@
   ]
  },
  "NASDAQ": {
-  "photo": 469,
-  "text": 1069,
-  "dash": 1070,
+  "photo": null,
+  "text": null,
+  "dash": null,
   "cd": {
    "rsi": 1795185077.2020533,
    "move": 1797517857.1700666,
