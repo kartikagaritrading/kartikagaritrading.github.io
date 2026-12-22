@@ -12,7 +12,7 @@
   },
   "tf": {
    "5m": "down",
-   "15m": "side",
+   "15m": "down",
    "1h": "down",
    "4h": "down",
    "1d": "down",
@@ -122,7 +122,7 @@
    "1h": "up",
    "4h": "up",
    "1d": "down",
-   "1w": "side"
+   "1w": "up"
   },
   "rz": "n",
   "seen": [
