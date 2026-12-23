@@ -14,7 +14,7 @@
    "5m": "down",
    "15m": "down",
    "1h": "side",
-   "4h": "side",
+   "4h": "up",
    "1d": "down",
    "1w": "down"
   },
