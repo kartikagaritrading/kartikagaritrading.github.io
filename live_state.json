@@ -12,7 +12,7 @@
   },
   "tf": {
    "5m": "down",
-   "15m": "side",
+   "15m": "down",
    "1h": "up",
    "4h": "up",
    "1d": "down",
@@ -80,9 +80,9 @@
   ]
  },
  "EUR/USD": {
-  "photo": 1118,
-  "text": 1119,
-  "dash": 1120,
+  "photo": null,
+  "text": null,
+  "dash": null,
   "cd": {
    "tf_4h": 1796901350.3962576,
    "tf_1h": 1794250889.721603,
@@ -106,9 +106,9 @@
   ]
  },
  "NASDAQ": {
-  "photo": 1319,
-  "text": 1320,
-  "dash": 1321,
+  "photo": null,
+  "text": null,
+  "dash": null,
   "cd": {
    "rsi": 1797863457.2916088,
    "move": 1798125363.2472155,
