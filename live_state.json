@@ -1,6 +1,6 @@
 {
  "BITCOIN": {
-  "photo": 1351,
+  "photo": 1497,
   "text": 1352,
   "dash": 1348,
   "cd": {
@@ -40,7 +40,7 @@
    "5m": "down",
    "15m": "down",
    "1h": "down",
-   "4h": "up",
+   "4h": "side",
    "1d": "down",
    "1w": "down"
   },
@@ -91,7 +91,7 @@
    "move": 1796843459.8625424
   },
   "tf": {
-   "5m": "side",
+   "5m": "down",
    "15m": "side",
    "1h": "down",
    "4h": "down",
