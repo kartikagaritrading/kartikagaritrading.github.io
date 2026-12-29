@@ -40,7 +40,7 @@
    "5m": "down",
    "15m": "down",
    "1h": "down",
-   "4h": "up",
+   "4h": "side",
    "1d": "down",
    "1w": "down"
   },
@@ -91,8 +91,8 @@
    "move": 1796843459.8625424
   },
   "tf": {
-   "5m": "side",
-   "15m": "up",
+   "5m": "down",
+   "15m": "down",
    "1h": "down",
    "4h": "down",
    "1d": "down",
