@@ -135,16 +135,6 @@
  "_morning": "2026-12-30",
  "_follow": [
   {
-   "name": "BITCOIN",
-   "emoji": "🟠",
-   "tag": "#Bitcoin",
-   "ts": 1798654554.108441,
-   "price": 48192.4296875,
-   "kind": "tf",
-   "rsi": 46.36237354368165,
-   "chg1": -0.3506915613681963
-  },
-  {
    "name": "EUR/USD",
    "emoji": "💶",
    "tag": "#EURUSD",
