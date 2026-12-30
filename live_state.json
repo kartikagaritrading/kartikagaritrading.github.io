@@ -40,7 +40,7 @@
    "5m": "up",
    "15m": "side",
    "1h": "down",
-   "4h": "side",
+   "4h": "up",
    "1d": "down",
    "1w": "down"
   },
@@ -98,7 +98,7 @@
    "1d": "down",
    "1w": "down"
   },
-  "rz": "os",
+  "rz": "n",
   "seen": [
    "rsi_os",
    "tf",
